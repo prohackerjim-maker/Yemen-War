@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The War in Yemen</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #121212;
+    }
+    /* Subtle horizontal scrollbar for timeline */
+    .timeline-scroll::-webkit-scrollbar {
+      height: 5px;
+    }
+    .timeline-scroll::-webkit-scrollbar-track {
+      background: #f5f5f4;
+    }
+    .timeline-scroll::-webkit-scrollbar-thumb {
+      background: #d6d3d1;
+      border-radius: 9999px;
+    }
+    .timeline-scroll::-webkit-scrollbar-thumb:hover {
+      background: #a8a29e;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-stone-200 selection:text-stone-900">
+
+  <main class="max-w-3xl mx-auto px-5 sm:px-8 pt-24 sm:pt-32 pb-12 sm:pb-16">
+
+    <!-- 1. FULL-WIDTH TITLE (CENTERED, NO SOURCE LABEL OR BORDER) -->
+    <header class="pb-4 mb-10 text-center">
+      <h1 class="font-serif text-[clamp(2.35rem,9vw,5.1rem)] leading-none font-bold tracking-tight text-stone-950 whitespace-nowrap">
+        The War in Yemen
+      </h1>
+    </header>
+
+    <!-- 2. HORIZONTAL SCROLLABLE TIMELINE (FIXED HEIGHT SO FRAME NEVER EXPANDS) -->
+    <section aria-label="Timeline" class="mb-14">
+      <p class="font-sans text-[11px] uppercase tracking-widest text-stone-400 mb-6 text-center">
+        Select or hover a date to view details
+      </p>
+      <div class="timeline-scroll overflow-x-auto pb-4">
+        <div class="inline-flex min-w-max min-h-[150px] items-start">
+          <!-- Event 1 -->
+          <div tabindex="0" role="button" onclick="toggleTimelineItem(this)" class="timeline-item group w-60 pr-6 relative pt-5 border-t border-stone-300 cursor-pointer focus:outline-none">
+            <span class="timeline-dot w-2.5 h-2.5 rounded-full bg-stone-400 group-hover:bg-stone-900 group-focus:bg-stone-900 transition-colors absolute -top-[5px] left-0"></span>
+            <time class="block font-sans text-xs font-semibold uppercase tracking-wider text-stone-600 group-hover:text-stone-950 group-focus:text-stone-950 transition-colors mb-2">2011</time>
+            <p class="timeline-desc font-serif text-base leading-snug text-stone-700 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300">
+              Millions protest peacefully for a year during the Arab Spring and remove President Ali Abdullah Saleh from power.
+            </p>
+          </div>
+
+          <!-- Event 2 -->
+          <div tabindex="0" role="button" onclick="toggleTimelineItem(this)" class="timeline-item group w-60 px-6 relative pt-5 border-t border-stone-300 cursor-pointer focus:outline-none">
+            <span class="timeline-dot w-2.5 h-2.5 rounded-full bg-stone-400 group-hover:bg-stone-900 group-focus:bg-stone-900 transition-colors absolute -top-[5px] left-6"></span>
+            <time class="block font-sans text-xs font-semibold uppercase tracking-wider text-stone-600 group-hover:text-stone-950 group-focus:text-stone-950 transition-colors mb-2">2012 to 2014</time>
+            <p class="timeline-desc font-serif text-base leading-snug text-stone-700 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300">
+              Abdrabbuh Mansur Hadi becomes president. All groups join a National Dialogue and write a new constitution.
+            </p>
+          </div>
+
+          <!-- Event 3 -->
+          <div tabindex="0" role="button" onclick="toggleTimelineItem(this)" class="timeline-item group w-60 px-6 relative pt-5 border-t border-stone-300 cursor-pointer focus:outline-none">
+            <span class="timeline-dot w-2.5 h-2.5 rounded-full bg-stone-400 group-hover:bg-stone-900 group-focus:bg-stone-900 transition-colors absolute -top-[5px] left-6"></span>
+            <time class="block font-sans text-xs font-semibold uppercase tracking-wider text-stone-600 group-hover:text-stone-950 group-focus:text-stone-950 transition-colors mb-2">September 2014</time>
+            <p class="timeline-desc font-serif text-base leading-snug text-stone-700 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300">
+              Weeks before the vote, Houthi fighters backed by Saleh and limited Iranian support take over Sana’a.
+            </p>
+          </div>
+
+          <!-- Event 4 -->
+          <div tabindex="0" role="button" onclick="toggleTimelineItem(this)" class="timeline-item group w-60 px-6 relative pt-5 border-t border-stone-300 cursor-pointer focus:outline-none">
+            <span class="timeline-dot w-2.5 h-2.5 rounded-full bg-stone-400 group-hover:bg-stone-900 group-focus:bg-stone-900 transition-colors absolute -top-[5px] left-6"></span>
+            <time class="block font-sans text-xs font-semibold uppercase tracking-wider text-stone-600 group-hover:text-stone-950 group-focus:text-stone-950 transition-colors mb-2">March 2015</time>
+            <p class="timeline-desc font-serif text-base leading-snug text-stone-700 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300">
+              After U.N. resolutions reject the coup, a coalition led by Saudi Arabia and the UAE enters the war to claim they will restore Hadi.
+            </p>
+          </div>
+
+          <!-- Event 5 -->
+          <div tabindex="0" role="button" onclick="toggleTimelineItem(this)" class="timeline-item group w-60 pl-6 relative pt-5 border-t border-stone-300 cursor-pointer focus:outline-none">
+            <span class="timeline-dot w-2.5 h-2.5 rounded-full bg-stone-400 group-hover:bg-stone-900 group-focus:bg-stone-900 transition-colors absolute -top-[5px] left-6"></span>
+            <time class="block font-sans text-xs font-semibold uppercase tracking-wider text-stone-600 group-hover:text-stone-950 group-focus:text-stone-950 transition-colors mb-2">2015 to 2018</time>
+            <p class="timeline-desc font-serif text-base leading-snug text-stone-700 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300">
+              Houthis hold 20 percent of Yemen while Saudi and UAE forces control the other 80 percent, leaving most Yemenis near famine.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE FOUR ASSIGNMENT POINTS (EDITORIAL FLOW, SIMPLE LANGUAGE, NO NUMBERS OR COLONS) -->
+    <article class="pt-2 space-y-16 font-serif text-lg sm:text-[19px] leading-relaxed text-stone-800">
+      <!-- Point 1 -->
+      <section>
+        <h2 class="font-serif text-2xl font-bold text-stone-950 mb-4">
+          The Cause of the Yemen War
+        </h2>
+        <p>
+          According to Tawakkol Karman, the Arab Spring in Yemen happened because of decades of corrupt and unfair rule. A small group of leaders kept all the power and wealth for themselves and refused to allow real change. In 2011, millions of Yemenis protested peacefully in public squares for a full year. They asked for freedom, justice, and equality, and they succeeded in removing President Ali Abdullah Saleh from power.
+        </p>
+      </section>
+
+      <!-- Point 2 -->
+      <section>
+        <h2 class="font-serif text-2xl font-bold text-stone-950 mb-4">
+          Reaction and Counterrevolution
+        </h2>
+        <p>
+          After Saleh stepped down, Yemen began a peaceful transition under a shared president named Abdrabbuh Mansur Hadi. Every political group, including the Houthi militia and Saleh’s party, joined a year-long National Dialogue and wrote a new constitution. Just weeks before people could vote on it, the Houthis teamed up with Saleh and used limited help from Iran to take over Sana’a in September 2014. They shut down news outlets and civic groups and stopped the move toward democracy. Later, Saudi Arabia and the UAE kept Hadi in Riyadh and stopped him from returning home.
+        </p>
+      </section>
+
+      <!-- Point 3 + Embedded Editorial Map -->
+      <section>
+        <h2 class="font-serif text-2xl font-bold text-stone-950 mb-4">
+          Conflicting Sides and Territory
+        </h2>
+
+        <div class="clearfix">
+          <!-- Map Container Floated Within Editorial Text (No Text or Labels) -->
+          <figure class="w-full sm:w-80 sm:float-right sm:ml-7 mb-5 mt-1">
+            <div id="google-map" class="w-full h-60 bg-stone-100 border border-stone-200 relative overflow-hidden"></div>
+          </figure>
+
+          <p class="mb-4">
+            The Houthis and Saleh wanted to stop democracy and take power for themselves, using limited support from Iran to grow Iranian influence in the region. At the same time, Karman says Saudi Arabia and the UAE entered the war in March 2015 because they feared a successful democracy next door, not because they wanted to help Hadi. Instead, they backed rival armed groups to divide Yemen into weak small states.
+          </p>
+          <p>
+            Today, the Houthis hold about 20 percent of Yemen, while Saudi and UAE forces control the other 80 percent. Rather than giving this land back to Hadi’s government, they took over Yemen’s islands, coastlines, seaports, airports, and oil and gas fields. This struggle focuses on the strategic <strong>Bab al-Mandab Strait</strong> along Yemen’s coast and connects to wider sea rivalry near the <strong>Strait of Hormuz</strong>.
+          </p>
+        </div>
+      </section>
+
+      <!-- Point 4 -->
+      <section>
+        <h2 class="font-serif text-2xl font-bold text-stone-950 mb-4">
+          Ending the Conflict and the Global Response
+        </h2>
+        <p class="mb-4">
+          To end the war, Karman says coalition airstrikes must stop, the air, land, and sea blockade must end, and Saudi and UAE forces must leave Yemen’s ports and islands. She also calls for all militias, both the Houthis and Saudi or UAE backed groups, to give up their weapons to the national army. Once President Hadi returns from Riyadh, Yemen can hold the public vote on its new constitution and then hold elections.
+        </p>
+        <p>
+          Karman criticizes world powers, including the United States, for turning away from Yemen’s peaceful revolution and supporting authoritarian leaders in the region. Even though the U.N. Security Council passed resolutions against the Houthi takeover, it failed to stop Saudi Arabia and the UAE from misusing those resolutions. As a result, 80 percent of Yemen’s people now face hunger and disease.
+        </p>
+      </section>
+
+    </article>
+
+  </main>
+
+  <!-- Google Maps JavaScript API with Fallback -->
+  <script>
+    function toggleTimelineItem(el) {
+      const isAlreadyOpen = el.classList.contains('is-open');
+      document.querySelectorAll('.timeline-item').forEach(item => {
+        item.classList.remove('is-open');
+        const desc = item.querySelector('.timeline-desc');
+        const dot = item.querySelector('.timeline-dot');
+        const time = item.querySelector('time');
+        desc.classList.remove('opacity-100');
+        desc.classList.add('opacity-0');
+        dot.classList.remove('bg-stone-900');
+        dot.classList.add('bg-stone-400');
+        time.classList.remove('text-stone-950');
+        time.classList.add('text-stone-600');
+      });
+
+      if (!isAlreadyOpen) {
+        el.classList.add('is-open');
+        const desc = el.querySelector('.timeline-desc');
+        const dot = el.querySelector('.timeline-dot');
+        const time = el.querySelector('time');
+        desc.classList.remove('opacity-0');
+        desc.classList.add('opacity-100');
+        dot.classList.remove('bg-stone-400');
+        dot.classList.add('bg-stone-900');
+        time.classList.remove('text-stone-600');
+        time.classList.add('text-stone-950');
+      }
+    }
+
+    let map = null;
+    let usingGoogleMaps = false;
+
+    // Set your Google Maps API key here if you have one
+    const GOOGLE_MAPS_API_KEY = "";
+
+    function loadGoogleMapsScript(apiKey) {
+      // Remove any existing Google Maps script tag to prevent duplicate loads
+      const existing = document.getElementById('gmaps-script');
+      if (existing) existing.remove();
+
+      const script = document.createElement('script');
+      script.id = 'gmaps-script';
+      script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}&callback=initMap`;
+      script.async = true;
+      script.defer = true;
+      script.onerror = renderFallbackMap;
+      document.body.appendChild(script);
+    }
+
+    function initMap() {
+      const mapEl = document.getElementById('google-map');
+      mapEl.innerHTML = "";
+      usingGoogleMaps = true;
+
+      // Minimalist grayscale/editorial map styling (no labels)
+      const editorialStyle = [
+        { elementType: "geometry", stylers: [{ color: "#f5f5f4" }] },
+        { elementType: "labels", stylers: [{ visibility: "off" }] },
+        { featureType: "water", elementType: "geometry", stylers: [{ color: "#dbeafe" }] },
+        { featureType: "administrative.country", elementType: "geometry.stroke", stylers: [{ color: "#78716c" }, { weight: 1.2 }] },
+        { featureType: "road", stylers: [{ visibility: "off" }] },
+        { featureType: "poi", stylers: [{ visibility: "off" }] }
+      ];
+
+      map = new google.maps.Map(mapEl, {
+        center: { lat: 18.5, lng: 49.5 },
+        zoom: 4,
+        styles: editorialStyle,
+        mapTypeControl: false,
+        streetViewControl: false,
+        fullscreenControl: false
+      });
+
+      // Highlight Yemen Territory (Approximate Polygon)
+      const yemenCoords = [
+        { lat: 16.40, lng: 42.78 },
+        { lat: 17.45, lng: 43.80 },
+        { lat: 17.40, lng: 47.00 },
+        { lat: 19.00, lng: 52.00 },
+        { lat: 16.65, lng: 53.10 },
+        { lat: 15.00, lng: 50.50 },
+        { lat: 13.95, lng: 48.20 },
+        { lat: 12.75, lng: 45.00 },
+        { lat: 12.65, lng: 43.45 },
+        { lat: 14.80, lng: 42.90 }
+      ];
+
+      const yemenHighlight = new google.maps.Polygon({
+        paths: yemenCoords,
+        strokeColor: "#b91c1c",
+        strokeOpacity: 0.85,
+        strokeWeight: 2,
+        fillColor: "#dc2626",
+        fillOpacity: 0.18,
+        map: map
+      });
+
+      // Highlight Bab al-Mandab Strait
+      const babAlMandab = new google.maps.Circle({
+        strokeColor: "#0369a1",
+        strokeOpacity: 0.9,
+        strokeWeight: 2,
+        fillColor: "#0284c7",
+        fillOpacity: 0.35,
+        map: map,
+        center: { lat: 12.5833, lng: 43.3333 },
+        radius: 65000
+      });
+
+      // Highlight Strait of Hormuz
+      const straitOfHormuz = new google.maps.Circle({
+        strokeColor: "#0369a1",
+        strokeOpacity: 0.9,
+        strokeWeight: 2,
+        fillColor: "#0284c7",
+        fillOpacity: 0.35,
+        map: map,
+        center: { lat: 26.5667, lng: 56.2500 },
+        radius: 85000
+      });
+
+      // InfoWindows for interactive clicking
+      const infoWindow = new google.maps.InfoWindow();
+
+      yemenHighlight.addListener("click", (e) => {
+        infoWindow.setContent("<div style='font-family:Inter,sans-serif;font-size:12px;color:#1c1917'><strong>Yemen</strong><br/>About 20% is held by Houthis and 80% is controlled by Saudi and UAE forces.</div>");
+        infoWindow.setPosition(e.latLng);
+        infoWindow.open(map);
+      });
+
+      babAlMandab.addListener("click", () => {
+        infoWindow.setContent("<div style='font-family:Inter,sans-serif;font-size:12px;color:#1c1917'><strong>Bab al-Mandab Strait</strong><br/>Key sea passage between the Red Sea and the Gulf of Aden along Yemen’s coast.</div>");
+        infoWindow.setPosition({ lat: 12.5833, lng: 43.3333 });
+        infoWindow.open(map);
+      });
+
+      straitOfHormuz.addListener("click", () => {
+        infoWindow.setContent("<div style='font-family:Inter,sans-serif;font-size:12px;color:#1c1917'><strong>Strait of Hormuz</strong><br/>Key Persian Gulf sea passage tied to wider regional rivalry.</div>");
+        infoWindow.setPosition({ lat: 26.5667, lng: 56.2500 });
+        infoWindow.open(map);
+      });
+    }
+
+    // Minimalist editorial vector map fallback when no valid Google Maps API key is active
+    function renderFallbackMap() {
+      usingGoogleMaps = false;
+      const mapEl = document.getElementById('google-map');
+      mapEl.innerHTML = `
+        <svg id="editorial-svg-map" viewBox="0 0 400 320" class="w-full h-full bg-[#e8eef3] transition-transform duration-500 ease-out" style="transform-origin: center center;">
+          <!-- Arabian Peninsula & Surrounding Landmasses -->
+          <path d="M 40,0 L 215,0 L 250,65 L 285,95 L 325,115 L 335,140 L 295,180 L 245,220 L 145,250 L 125,235 L 95,155 L 55,80 Z" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+          <!-- Iran (North of Strait of Hormuz) -->
+          <path d="M 235,0 L 400,0 L 400,95 L 340,95 L 305,78 L 270,50 Z" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+          <!-- Horn of Africa (West of Bab al-Mandab) -->
+          <path d="M 0,130 L 65,155 L 118,242 L 155,255 L 130,320 L 0,320 Z" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+
+          <!-- Highlighted Yemen Territory -->
+          <polygon points="118,185 155,178 215,168 245,188 225,212 185,228 145,244 126,238"
+                   fill="rgba(220, 38, 38, 0.22)" stroke="#b91c1c" stroke-width="1.75" />
+          <text x="172" y="206" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#7f1d1d" text-anchor="middle">YEMEN</text>
+
+          <!-- Highlighted Bab al-Mandab Strait -->
+          <circle cx="123" cy="242" r="14" fill="rgba(2, 132, 199, 0.32)" stroke="#0369a1" stroke-width="1.5" />
+          <text x="123" y="268" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="#0c4a6e" text-anchor="middle">Bab al-Mandab Strait</text>
+
+          <!-- Highlighted Strait of Hormuz -->
+          <circle cx="305" cy="92" r="15" fill="rgba(2, 132, 199, 0.32)" stroke="#0369a1" stroke-width="1.5" />
+          <text x="305" y="119" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="#0c4a6e" text-anchor="middle">Strait of Hormuz</text>
+        </svg>
+      `;
+    }
+
+    // Handle Google Maps auth failure cleanly without console-breaking UI
+    window.gm_authFailure = function () {
+      renderFallbackMap();
+    };
+
+    // Initialize: Load Google Maps if key is provided, otherwise render the interactive editorial map
+    window.addEventListener('DOMContentLoaded', () => {
+      if (GOOGLE_MAPS_API_KEY && GOOGLE_MAPS_API_KEY !== "YOUR_GOOGLE_MAPS_API_KEY") {
+        loadGoogleMapsScript(GOOGLE_MAPS_API_KEY);
+      } else {
+        renderFallbackMap();
+      }
+    });
+  </script>
+</body>
+</html>
